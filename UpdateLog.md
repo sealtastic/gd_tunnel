@@ -6,6 +6,10 @@
 
 - Fixed some bugs
 
+- Improved slope physics
+
+- Improved ship physics
+
 - Improved performance
 
 Enjoy^^
