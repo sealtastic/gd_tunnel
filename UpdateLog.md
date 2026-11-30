@@ -12,4 +12,6 @@
 
 - Improved performance
 
+- Added roblox game notifications
+
 Enjoy^^
