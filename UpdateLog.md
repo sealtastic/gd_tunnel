@@ -6,6 +6,8 @@
 
 - Fixed some bugs
 
+- Updated physics
+
 - Improved slope physics
 
 - Improved ship physics
