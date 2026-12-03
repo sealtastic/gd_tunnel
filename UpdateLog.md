@@ -1,19 +1,7 @@
-# Update 0.821
+# Update 0.822
 
-- Added level colaboration on versus mode
-
-- Added gravity trigger
+- Added custom background support
 
 - Fixed some bugs
-
-- Updated physics
-
-- Improved slope physics
-
-- Improved ship physics
-
-- Improved performance
-
-- Added roblox game notifications
 
 Enjoy^^
