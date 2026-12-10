@@ -1,7 +1,9 @@
-# Update 0.822
+# Update 0.8221
 
-- Added custom background support
+- Added feedback button
 
-- Fixed some bugs
+- Fixed a bug where sending levels would cause an error
+
+- Other stuff i guess
 
 Enjoy^^
