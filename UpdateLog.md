@@ -1,21 +1,19 @@
-# Update 0.83
+# Update 0.84
 
-- Added feedback button
+- Added undo/redo
 
-- Added credits button in the update logs
+- Improved slope textures
 
-- Improved UI
+- Improved some UI
 
-- Improved how colors work
+- Improved dialogue system
 
-- Added ground colors
+- Fixed flipping in the editor
 
-- Added line colors in the editor
+- Added emoji support:smile:
 
-- Fixed a bug where sending levels would cause an error
+- 10 new songs
 
-- Other stuff i guess
-
-- Squashed some bugs!!
+- Squashed some bugs!
 
 Enjoy^^
