@@ -1,19 +1,23 @@
-# Update 0.84
+# Update 0.841
 
-- Added undo/redo
+- Enhanced object textures
 
-- Improved slope textures
+- Fixed most visual bugs in objects
 
-- Improved some UI
+- Added best percentage in main levels
 
-- Improved dialogue system
+- Added the ability to view profiles from Atomize's menu
 
-- Fixed flipping in the editor
+- Fixed some bugs related to pads being flipped ingame
 
-- Added emoji support:smile:
+- Fixed some bugs related to spider pads/rings ignoring flip status
 
-- 10 new songs
+- Modified the physics for blue pads
 
-- Squashed some bugs!
+- Fixed a bug where new best wouldn't show up
+
+- Fixed a bug where objects would fail to appear in low graphic settings
+
+- Squashed some other bugs that i forgot i fixed
 
 Enjoy^^
