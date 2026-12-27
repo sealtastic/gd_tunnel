@@ -1,23 +1,34 @@
-# Update 0.841
+# Update 0.842
 
-- Enhanced object textures
+I've made a few changes to Atom;)
+## "partmod"
 
-- Fixed most visual bugs in objects
+You're now able to use the :FindFirstChild() function in atom:
+`partmod findChild [instance] [string]`
+Which would be similar to `[instance]:FindFirstChild([string])`
+(Sets !NEW to the found instance, otherwise, nil)
 
-- Added best percentage in main levels
+I've also added the ability to fetch children of an instance with a number
+`partmod getChildNum [instance] [number]`
+I've added this to allow people to loop over the children of an instance.
+(Sets !NEW to the instance, otherwise, nil)
 
-- Added the ability to view profiles from Atomize's menu
+Finally, i've added the ability to get the class name of an instance
+partmod getClassName [instance]
+(Sets !NEW to the instance's classname in string)
 
-- Fixed some bugs related to pads being flipped ingame
+## "new"
 
-- Fixed some bugs related to spider pads/rings ignoring flip status
+You're now able to create any roblox class by placing their className as the first arg. This should be used rather than the hardcoded string -> classnames.
 
-- Modified the physics for blue pads
+## "print"
 
-- Fixed a bug where new best wouldn't show up
+You're now able to print variable's & other stuff
 
-- Fixed a bug where objects would fail to appear in low graphic settings
+## Atom
 
-- Squashed some other bugs that i forgot i fixed
+You no longer need to place a loop statement at the bottom of your script if a link statement has been declared.
+
+- Added random tab (2.0 levels & below)
 
 Enjoy^^
