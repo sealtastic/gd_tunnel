@@ -1,5 +1,7 @@
-# Update 0.8421
+# Update 0.8422
 
 - Improved performance kinda i think
+
+- Improved physics
 
 ok
